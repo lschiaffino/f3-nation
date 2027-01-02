@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.13.0](https://github.com/F3-Nation/f3-nation/compare/auth@2.12.0...auth@2.13.0) (2027-01-02)
+
+
+### Features
+
+* **admin,api:** remove the OAuth Clients screen and its API routes ([#2600](https://github.com/F3-Nation/f3-nation/issues/2600)) ([e5b15c0](https://github.com/F3-Nation/f3-nation/commit/e5b15c0670bd1c05d342ae09b5bafa19a464f1bd))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 1.6.0
+    * @acme/db bumped to 0.19.0
+    * @acme/shared bumped to 0.12.0
+    * @acme/ui bumped to 0.3.8
+
 ## [2.12.0](https://github.com/F3-Nation/f3-nation/compare/auth@2.11.0...auth@2.12.0) (2026-12-29)
 
 
